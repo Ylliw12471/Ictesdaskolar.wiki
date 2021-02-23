@@ -1,0 +1,1 @@
+[PC Parts - Main memory / RAM](https://downloadfreedomainsite.wordpress.com/2021/02/20/watch-13-computer-101-rom-how-computer-boot-up-tagalog-on-youtube/)
